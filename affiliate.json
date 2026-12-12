@@ -15,13 +15,13 @@
   {
    "id": "phototidy-promo",
    "title": "おすすめアプリ",
-   "productName": "PhotoTidy（写真整理アプリ）",
+   "productName": "PhotoTidy",
    "url": "https://abc-fukuoka.github.io/apps.html",
    "image": "https://abc-fukuoka.github.io/phototidy-icon.png",
    "price": "",
    "currency": "JPY",
    "priceSource": "",
-   "description": "スワイプで写真を仕分けて、たまった写真をすっきり整理。",
+   "description": "写真整理アプリ",
    "buttonText": "アプリを見る"
   }
  ]
