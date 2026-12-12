@@ -22,7 +22,8 @@
    "currency": "JPY",
    "priceSource": "",
    "description": "写真整理アプリ",
-   "buttonText": "アプリを見る"
+   "buttonText": "アプリを見る",
+   "type": "promo"
   }
  ]
 }
