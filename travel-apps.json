@@ -1,1 +1,403 @@
-{"categories":["地図","タクシー","地下鉄","電車","決済・交通","翻訳","出前","連絡","予約"],"countries":[{"apps":[{"category":"地図","essential":true,"iosScheme":"nmap://","name":"NAVER Map（ネイバーマップ）","note":"韓国ではGoogleマップの徒歩・車ナビが使えないため必須。日本語対応。","packageAndroid":"com.nhn.android.nmap","storeUrlAndroid":"https://play.google.com/store/apps/details?id=com.nhn.android.nmap"},{"category":"地図","essential":false,"iosScheme":"","name":"KakaoMap（カカオマップ）","needsVerification":true,"note":"地図の予備。パッケージ名は公開前にPlayで再確認する。","packageAndroid":"","storeUrlAndroid":""},{"category":"タクシー","essential":true,"iosScheme":"","name":"k.ride（ケーライド）","note":"外国人旅行者向け。海外カード・Google/Appleログイン可。タクシーはまずこれ。","packageAndroid":"com.kakaomobility.kride","storeUrlAndroid":"https://play.google.com/store/apps/details?id=com.kakaomobility.kride"},{"category":"タクシー","essential":false,"iosScheme":"","name":"Kakao T（カカオT）","note":"韓国最大手だがKakaoアカウント/現地番号が要る場合あり。登録済みなら強い。","packageAndroid":"com.kakao.taxi","storeUrlAndroid":"https://play.google.com/store/apps/details?id=com.kakao.taxi"},{"category":"地下鉄","essential":true,"iosScheme":"","name":"KakaoMetro（カカオメトロ）","note":"地下鉄の路線・乗り換え・出口案内。","packageAndroid":"net.orizinal.subway","storeUrlAndroid":"https://play.google.com/store/apps/details?id=net.orizinal.subway"},{"category":"決済・交通","essential":true,"iosScheme":"","name":"WOWPASS（ワオパス）","note":"両替・決済・T-money交通を1枚に。残高確認に使う。","packageAndroid":"com.wow.wowpass","storeUrlAndroid":"https://play.google.com/store/apps/details?id=com.wow.wowpass"},{"category":"翻訳","essential":true,"iosScheme":"","name":"Papago（パパゴ）","note":"韓国語の文字・音声・写真翻訳。オフライン用データの事前DL推奨。","packageAndroid":"com.naver.labs.translator","storeUrlAndroid":"https://play.google.com/store/apps/details?id=com.naver.labs.translator"},{"category":"電車","essential":false,"iosScheme":"","name":"KORAIL+（KTX予約）","needsVerification":true,"note":"ソウル↔釜山など都市間移動のとき。パッケージ名は公開前に再確認。","packageAndroid":"","storeUrlAndroid":""},{"category":"連絡","essential":false,"iosScheme":"","name":"KakaoTalk（カカオトーク）","needsVerification":true,"note":"ホテル・ガイドとの連絡用。パッケージ名は公開前に再確認。","packageAndroid":"","storeUrlAndroid":""}],"code":"KR","currency":{"code":"KRW","jpyPerUnit":0.1217,"rateAsOf":"2026-12-13","rateNote":"1円=8.2154ウォン（2026-12-13時点）から換算。両替・カード手数料は別。","symbol":"₩"},"emergency":[{"label":"警察","note":"つながったら「ジャパニーズプリーズ」で通訳3者通話","number":"112"},{"label":"救急・消防","note":"日本語通訳・病院案内も相談可","number":"119"},{"label":"観光通訳案内（日本語）","note":"旅行中の困りごと・通訳相談","number":"1330"},{"label":"外国人総合案内センター","note":"出入国・滞在の相談","number":"1345"},{"label":"在韓国日本国大使館 領事部","note":"ソウル特別市鍾路区栗谷路6 TWIN TREE TOWER A棟8階","number":"+82-2-739-7400"},{"label":"在釜山日本国総領事館","note":"釜山・慶尚道方面","number":"+82-51-465-5101"}],"flag":"🇰🇷","nameJa":"韓国","nameLocal":"한국","packingTemplates":["basic","kr_winter","kr_summer"],"phrases":[{"ja":"ありがとうございます","local":"감사합니다","reading":"カムサハムニダ"},{"ja":"すみません（呼びかけ）","local":"저기요","reading":"チョギヨ"},{"ja":"これください","local":"이거 주세요","reading":"イゴ ジュセヨ"},{"ja":"いくらですか？","local":"얼마예요?","reading":"オルマエヨ"},{"ja":"トイレはどこですか？","local":"화장실 어디예요?","reading":"ファジャンシル オディエヨ"},{"ja":"会計お願いします","local":"계산해 주세요","reading":"ケサネ ジュセヨ"},{"ja":"辛くしないでください","local":"맵지 않게 해 주세요","reading":"メプチ アンケ ヘジュセヨ"},{"ja":"日本語話せますか？","local":"일본어 할 수 있어요?","reading":"イルボノ ハルス イッソヨ"},{"ja":"助けてください","local":"도와주세요","reading":"トワジュセヨ"},{"ja":"この住所までお願いします","local":"이 주소까지 가 주세요","reading":"イ ジュソカジ カ ジュセヨ"}],"plug":"Cタイプ・SEタイプ（丸型2穴）","status":"ready","timezoneNote":"日本との時差なし（どちらもUTC+9）","tip":"原則不要","voltage":"220V / 60Hz"},{"apps":[],"code":"JP","currency":{"code":"JPY","jpyPerUnit":1,"rateAsOf":"2026-12-14","rateNote":"","symbol":"¥"},"draftNote":"帰国時・国内旅行用。アプリ一覧は公開前に確認して埋める。","emergency":[{"label":"警察","note":"","number":"110"},{"label":"救急・消防","note":"","number":"119"}],"flag":"🇯🇵","nameJa":"日本","nameLocal":"日本","packingTemplates":["basic"],"phrases":[],"plug":"Aタイプ","status":"draft","timezoneNote":"基準（UTC+9）","tip":"原則不要","voltage":"100V / 50・60Hz"},{"apps":[],"code":"US","currency":{"code":"USD","jpyPerUnit":0,"rateAsOf":"","rateNote":"公開前にレートを設定","symbol":"$"},"draftNote":"地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。","emergency":[{"label":"緊急（警察・救急・消防）","note":"","number":"911"}],"flag":"🇺🇸","nameJa":"アメリカ","nameLocal":"United States","packingTemplates":["basic"],"phrases":[],"plug":"Aタイプ・Bタイプ","status":"draft","timezoneNote":"都市により日本より13〜17時間遅れ（夏時間で変動）","tip":"レストラン等で15〜20%が目安","voltage":"120V / 60Hz"},{"apps":[],"code":"BR","currency":{"code":"BRL","jpyPerUnit":0,"rateAsOf":"","rateNote":"公開前にレートを設定","symbol":"R$"},"draftNote":"地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。","emergency":[{"label":"警察","note":"","number":"190"},{"label":"救急","note":"","number":"192"}],"flag":"🇧🇷","nameJa":"ブラジル","nameLocal":"Brasil","packingTemplates":["basic"],"phrases":[],"plug":"Cタイプ・Nタイプ","status":"draft","timezoneNote":"日本より12時間遅れ（サンパウロ基準）","tip":"レストランで10%程度が目安","voltage":"127V/220V（都市により異なる）/ 60Hz"}],"note":"サーバー管理用データ。会社サイトに travel-apps.json として置き、アプリ更新なしで国・アプリ・フレーズ・レートを追加/入れ替えする。affiliate.json / apps-promo.json と同じ方式。レートは目安で、アプリ内でも手修正できる。","packingTemplates":{"basic":{"items":["パスポート","航空券・eチケット（画面保存）","ホテル予約確認（画面保存）","クレジットカード（2枚）","現金（現地通貨を少し）","スマホ充電器・ケーブル","モバイルバッテリー","変換プラグ","常備薬","着替え","洗面用具","歯ブラシ","ハンカチ・ティッシュ","エコバッグ","ジップ袋","海外旅行保険の控え（画面保存）","緊急連絡先メモ"],"name":"基本（海外共通）"},"kr_summer":{"items":["半袖＋羽織り（冷房対策）","日焼け止め","帽子・サングラス","折りたたみ傘","歩きやすい靴","変換プラグ（C・SEタイプ）","T-money/WOWPASSの準備","Papagoのオフライン韓国語データ"],"name":"韓国・夏"},"kr_winter":{"items":["厚手のコート（ダウン）","ヒートテック等の防寒インナー","手袋・マフラー・帽子","貼るカイロ","滑りにくい靴","保湿クリーム・リップ","変換プラグ（C・SEタイプ）","T-money/WOWPASSの準備","Papagoのオフライン韓国語データ"],"name":"韓国・冬"}},"updatedAt":"2026-12-14","version":1}
+{
+  "categories": [
+    "地図",
+    "タクシー",
+    "地下鉄",
+    "電車",
+    "決済・交通",
+    "翻訳",
+    "出前",
+    "連絡",
+    "予約"
+  ],
+  "countries": [
+    {
+      "apps": [
+        {
+          "category": "地図",
+          "essential": true,
+          "iosScheme": "nmap://",
+          "name": "NAVER Map（ネイバーマップ）",
+          "note": "韓国ではGoogleマップの徒歩・車ナビが使えないため必須。日本語対応。",
+          "packageAndroid": "com.nhn.android.nmap",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.nhn.android.nmap"
+        },
+        {
+          "category": "地図",
+          "essential": false,
+          "iosScheme": "",
+          "name": "KakaoMap（カカオマップ）",
+          "needsVerification": true,
+          "note": "地図の予備。パッケージ名は公開前にPlayで再確認する。",
+          "packageAndroid": "",
+          "storeUrlAndroid": ""
+        },
+        {
+          "category": "タクシー",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Kakao T（カカオT）",
+          "note": "韓国最大手だがKakaoアカウント/現地番号が要る場合あり。登録済みなら強い。",
+          "packageAndroid": "com.kakao.taxi",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.kakao.taxi"
+        },
+        {
+          "category": "タクシー",
+          "name": "Uber（ウーバー）",
+          "packageAndroid": "com.ubercab",
+          "iosScheme": "uber://",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.ubercab",
+          "note": "世界共通の配車アプリ。韓国でも利用可",
+          "essential": false,
+          "needsVerification": false
+        },
+        {
+          "category": "タクシー",
+          "essential": false,
+          "iosScheme": "",
+          "name": "k.ride（ケーライド）",
+          "note": "外国人旅行者向け。海外カード・Google/Appleログイン可。タクシーはまずこれ。",
+          "packageAndroid": "com.kakaomobility.kride",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.kakaomobility.kride"
+        },
+        {
+          "category": "地下鉄",
+          "essential": true,
+          "iosScheme": "",
+          "name": "KakaoMetro（カカオメトロ）",
+          "note": "地下鉄の路線・乗り換え・出口案内。",
+          "packageAndroid": "net.orizinal.subway",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=net.orizinal.subway"
+        },
+        {
+          "category": "決済・交通",
+          "essential": true,
+          "iosScheme": "",
+          "name": "WOWPASS（ワオパス）",
+          "note": "両替・決済・T-money交通を1枚に。残高確認に使う。",
+          "packageAndroid": "com.wow.wowpass",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.wow.wowpass"
+        },
+        {
+          "category": "翻訳",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Papago（パパゴ）",
+          "note": "韓国語の文字・音声・写真翻訳。オフライン用データの事前DL推奨。",
+          "packageAndroid": "com.naver.labs.translator",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.naver.labs.translator"
+        },
+        {
+          "category": "電車",
+          "essential": false,
+          "iosScheme": "",
+          "name": "KORAIL+（KTX予約）",
+          "needsVerification": true,
+          "note": "ソウル↔釜山など都市間移動のとき。パッケージ名は公開前に再確認。",
+          "packageAndroid": "",
+          "storeUrlAndroid": ""
+        },
+        {
+          "category": "連絡",
+          "essential": false,
+          "iosScheme": "",
+          "name": "KakaoTalk（カカオトーク）",
+          "needsVerification": true,
+          "note": "ホテル・ガイドとの連絡用。パッケージ名は公開前に再確認。",
+          "packageAndroid": "",
+          "storeUrlAndroid": ""
+        }
+      ],
+      "code": "KR",
+      "currency": {
+        "code": "KRW",
+        "jpyPerUnit": 0.1217,
+        "rateAsOf": "2026-12-13",
+        "rateNote": "1円=8.2154ウォン（2026-12-13時点）から換算。両替・カード手数料は別。",
+        "symbol": "₩"
+      },
+      "emergency": [
+        {
+          "label": "警察",
+          "note": "つながったら「ジャパニーズプリーズ」で通訳3者通話",
+          "number": "112"
+        },
+        {
+          "label": "救急・消防",
+          "note": "日本語通訳・病院案内も相談可",
+          "number": "119"
+        },
+        {
+          "label": "観光通訳案内（日本語）",
+          "note": "旅行中の困りごと・通訳相談",
+          "number": "1330"
+        },
+        {
+          "label": "外国人総合案内センター",
+          "note": "出入国・滞在の相談",
+          "number": "1345"
+        },
+        {
+          "label": "在韓国日本国大使館 領事部",
+          "note": "ソウル特別市鍾路区栗谷路6 TWIN TREE TOWER A棟8階",
+          "number": "+82-2-739-7400"
+        },
+        {
+          "label": "在釜山日本国総領事館",
+          "note": "釜山・慶尚道方面",
+          "number": "+82-51-465-5101"
+        }
+      ],
+      "flag": "🇰🇷",
+      "nameJa": "韓国",
+      "nameLocal": "한국",
+      "packingTemplates": [
+        "basic",
+        "kr_winter",
+        "kr_summer"
+      ],
+      "phrases": [
+        {
+          "ja": "ありがとうございます",
+          "local": "감사합니다",
+          "reading": "カムサハムニダ"
+        },
+        {
+          "ja": "すみません（呼びかけ）",
+          "local": "저기요",
+          "reading": "チョギヨ"
+        },
+        {
+          "ja": "これください",
+          "local": "이거 주세요",
+          "reading": "イゴ ジュセヨ"
+        },
+        {
+          "ja": "いくらですか？",
+          "local": "얼마예요?",
+          "reading": "オルマエヨ"
+        },
+        {
+          "ja": "トイレはどこですか？",
+          "local": "화장실 어디예요?",
+          "reading": "ファジャンシル オディエヨ"
+        },
+        {
+          "ja": "会計お願いします",
+          "local": "계산해 주세요",
+          "reading": "ケサネ ジュセヨ"
+        },
+        {
+          "ja": "辛くしないでください",
+          "local": "맵지 않게 해 주세요",
+          "reading": "メプチ アンケ ヘジュセヨ"
+        },
+        {
+          "ja": "日本語話せますか？",
+          "local": "일본어 할 수 있어요?",
+          "reading": "イルボノ ハルス イッソヨ"
+        },
+        {
+          "ja": "助けてください",
+          "local": "도와주세요",
+          "reading": "トワジュセヨ"
+        },
+        {
+          "ja": "この住所までお願いします",
+          "local": "이 주소까지 가 주세요",
+          "reading": "イ ジュソカジ カ ジュセヨ"
+        }
+      ],
+      "plug": "Cタイプ・SEタイプ（丸型2穴）",
+      "status": "ready",
+      "timezoneNote": "日本との時差なし（どちらもUTC+9）",
+      "tip": "原則不要",
+      "voltage": "220V / 60Hz",
+      "city": {
+        "nameJa": "ソウル",
+        "nameEn": "Seoul",
+        "latitude": 37.5665,
+        "longitude": 126.978
+      },
+      "ttsLocale": "ko-KR"
+    },
+    {
+      "apps": [],
+      "code": "JP",
+      "currency": {
+        "code": "JPY",
+        "jpyPerUnit": 1,
+        "rateAsOf": "2026-12-14",
+        "rateNote": "",
+        "symbol": "¥"
+      },
+      "draftNote": "帰国時・国内旅行用。アプリ一覧は公開前に確認して埋める。",
+      "emergency": [
+        {
+          "label": "警察",
+          "note": "",
+          "number": "110"
+        },
+        {
+          "label": "救急・消防",
+          "note": "",
+          "number": "119"
+        }
+      ],
+      "flag": "🇯🇵",
+      "nameJa": "日本",
+      "nameLocal": "日本",
+      "packingTemplates": [
+        "basic"
+      ],
+      "phrases": [],
+      "plug": "Aタイプ",
+      "status": "draft",
+      "timezoneNote": "基準（UTC+9）",
+      "tip": "原則不要",
+      "voltage": "100V / 50・60Hz",
+      "city": {
+        "nameJa": "東京",
+        "nameEn": "Tokyo",
+        "latitude": 35.6762,
+        "longitude": 139.6503
+      },
+      "ttsLocale": "ja-JP"
+    },
+    {
+      "apps": [],
+      "code": "US",
+      "currency": {
+        "code": "USD",
+        "jpyPerUnit": 0,
+        "rateAsOf": "",
+        "rateNote": "公開前にレートを設定",
+        "symbol": "$"
+      },
+      "draftNote": "地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。",
+      "emergency": [
+        {
+          "label": "緊急（警察・救急・消防）",
+          "note": "",
+          "number": "911"
+        }
+      ],
+      "flag": "🇺🇸",
+      "nameJa": "アメリカ",
+      "nameLocal": "United States",
+      "packingTemplates": [
+        "basic"
+      ],
+      "phrases": [],
+      "plug": "Aタイプ・Bタイプ",
+      "status": "draft",
+      "timezoneNote": "都市により日本より13〜17時間遅れ（夏時間で変動）",
+      "tip": "レストラン等で15〜20%が目安",
+      "voltage": "120V / 60Hz",
+      "city": {
+        "nameJa": "ニューヨーク",
+        "nameEn": "New York",
+        "latitude": 40.7128,
+        "longitude": -74.006
+      },
+      "ttsLocale": "en-US"
+    },
+    {
+      "apps": [],
+      "code": "BR",
+      "currency": {
+        "code": "BRL",
+        "jpyPerUnit": 0,
+        "rateAsOf": "",
+        "rateNote": "公開前にレートを設定",
+        "symbol": "R$"
+      },
+      "draftNote": "地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。",
+      "emergency": [
+        {
+          "label": "警察",
+          "note": "",
+          "number": "190"
+        },
+        {
+          "label": "救急",
+          "note": "",
+          "number": "192"
+        }
+      ],
+      "flag": "🇧🇷",
+      "nameJa": "ブラジル",
+      "nameLocal": "Brasil",
+      "packingTemplates": [
+        "basic"
+      ],
+      "phrases": [],
+      "plug": "Cタイプ・Nタイプ",
+      "status": "draft",
+      "timezoneNote": "日本より12時間遅れ（サンパウロ基準）",
+      "tip": "レストランで10%程度が目安",
+      "voltage": "127V/220V（都市により異なる）/ 60Hz",
+      "city": {
+        "nameJa": "サンパウロ",
+        "nameEn": "São Paulo",
+        "latitude": -23.5505,
+        "longitude": -46.6333
+      },
+      "ttsLocale": "pt-BR"
+    }
+  ],
+  "note": "サーバー管理用データ。会社サイトに travel-apps.json として置き、アプリ更新なしで国・アプリ・フレーズ・レートを追加/入れ替えする。affiliate.json / apps-promo.json と同じ方式。レートは目安で、アプリ内でも手修正できる。",
+  "packingTemplates": {
+    "basic": {
+      "items": [
+        "パスポート",
+        "航空券・eチケット（画面保存）",
+        "ホテル予約確認（画面保存）",
+        "クレジットカード（2枚）",
+        "現金（現地通貨を少し）",
+        "スマホ充電器・ケーブル",
+        "モバイルバッテリー",
+        "変換プラグ",
+        "常備薬",
+        "着替え",
+        "洗面用具",
+        "歯ブラシ",
+        "ハンカチ・ティッシュ",
+        "エコバッグ",
+        "ジップ袋",
+        "海外旅行保険の控え（画面保存）",
+        "緊急連絡先メモ"
+      ],
+      "name": "基本（海外共通）"
+    },
+    "kr_summer": {
+      "items": [
+        "半袖＋羽織り（冷房対策）",
+        "日焼け止め",
+        "帽子・サングラス",
+        "折りたたみ傘",
+        "歩きやすい靴",
+        "変換プラグ（C・SEタイプ）",
+        "T-money/WOWPASSの準備",
+        "Papagoのオフライン韓国語データ"
+      ],
+      "name": "韓国・夏"
+    },
+    "kr_winter": {
+      "items": [
+        "厚手のコート（ダウン）",
+        "ヒートテック等の防寒インナー",
+        "手袋・マフラー・帽子",
+        "貼るカイロ",
+        "滑りにくい靴",
+        "保湿クリーム・リップ",
+        "変換プラグ（C・SEタイプ）",
+        "T-money/WOWPASSの準備",
+        "Papagoのオフライン韓国語データ"
+      ],
+      "name": "韓国・冬"
+    }
+  },
+  "updatedAt": "2026-12-14",
+  "version": 3
+}
