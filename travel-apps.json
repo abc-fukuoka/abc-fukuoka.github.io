@@ -3,12 +3,12 @@
     "地図",
     "タクシー",
     "地下鉄",
-    "電車",
+    "空港",
     "決済・交通",
     "翻訳",
     "出前",
-    "連絡",
-    "予約"
+    "予約",
+    "帰国手続き"
   ],
   "countries": [
     {
@@ -96,26 +96,27 @@
           "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.naver.labs.translator"
         },
         {
-          "category": "電車",
-          "id": "korail-plus",
+          "category": "空港",
+          "id": "icn-smartpass",
           "essential": false,
           "iosScheme": "",
-          "name": "KORAIL+（KTX予約）",
-          "needsVerification": true,
-          "note": "ソウル↔釜山など都市間移動のとき。パッケージ名は公開前に再確認。",
-          "packageAndroid": "",
-          "storeUrlAndroid": ""
+          "name": "スマートパス（ICN SMARTPASS）",
+          "needsVerification": false,
+          "note": "仁川空港の顔認証搭乗（スマートパス）。事前登録で保安検査・搭乗がスムーズに。",
+          "packageAndroid": "kr.airport.android.smartpass",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=kr.airport.android.smartpass"
         },
         {
-          "category": "連絡",
-          "id": "kakaotalk",
-          "essential": false,
+          "category": "帰国手続き",
+          "id": "visit-japan-web",
+          "essential": true,
           "iosScheme": "",
-          "name": "KakaoTalk（カカオトーク）",
-          "needsVerification": true,
-          "note": "ホテル・ガイドとの連絡用。パッケージ名は公開前に再確認。",
+          "name": "Visit Japan Web",
+          "needsVerification": false,
+          "note": "日本帰国時の入国審査・税関申告。公式アプリはなく、デジタル庁の公式サイトで手続きします。",
           "packageAndroid": "",
-          "storeUrlAndroid": ""
+          "storeUrlAndroid": "",
+          "webUrl": "https://www.vjw.digital.go.jp/"
         }
       ],
       "code": "KR",
@@ -449,5 +450,5 @@
     }
   },
   "updatedAt": "2026-12-14",
-  "version": 5
+  "version": 6
 }
