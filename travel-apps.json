@@ -27,12 +27,12 @@
           "category": "地図",
           "id": "kakao-map",
           "essential": false,
-          "iosScheme": "",
+          "iosScheme": "kakaomap://",
           "name": "KakaoMap（カカオマップ）",
-          "needsVerification": true,
-          "note": "地図の予備。パッケージ名は公開前にPlayで再確認する。",
-          "packageAndroid": "",
-          "storeUrlAndroid": ""
+          "needsVerification": false,
+          "note": "地図の予備。NAVER Mapと並ぶ韓国の定番地図アプリ。",
+          "packageAndroid": "net.daum.android.map",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=net.daum.android.map"
         },
         {
           "category": "タクシー",
@@ -449,6 +449,6 @@
       "name": "韓国・冬"
     }
   },
-  "updatedAt": "2026-12-14",
-  "version": 6
+  "updatedAt": "2026-12-15",
+  "version": 7
 }
