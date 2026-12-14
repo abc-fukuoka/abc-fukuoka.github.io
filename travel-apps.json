@@ -168,54 +168,94 @@
       ],
       "phrases": [
         {
-          "ja": "ありがとうございます",
-          "local": "감사합니다",
-          "reading": "カムサハムニダ"
+          "ja": "こんにちは",
+          "local": "안녕하세요",
+          "reading": "アンニョンハセヨ",
+          "category": "greeting"
         },
         {
-          "ja": "すみません（呼びかけ）",
-          "local": "저기요",
-          "reading": "チョギヨ"
+          "ja": "ありがとうございます",
+          "local": "감사합니다",
+          "reading": "カムサハムニダ",
+          "category": "greeting"
         },
         {
           "ja": "これください",
           "local": "이거 주세요",
-          "reading": "イゴ ジュセヨ"
+          "reading": "イゴ ジュセヨ",
+          "category": "food"
         },
         {
           "ja": "いくらですか？",
           "local": "얼마예요?",
-          "reading": "オルマエヨ"
+          "reading": "オルマエヨ",
+          "category": "food"
         },
         {
           "ja": "トイレはどこですか？",
           "local": "화장실 어디예요?",
-          "reading": "ファジャンシル オディエヨ"
+          "reading": "ファジャンシル オディエヨ",
+          "category": "move"
         },
         {
-          "ja": "会計お願いします",
-          "local": "계산해 주세요",
-          "reading": "ケサネ ジュセヨ"
-        },
-        {
-          "ja": "辛くしないでください",
-          "local": "맵지 않게 해 주세요",
-          "reading": "メプチ アンケ ヘジュセヨ"
-        },
-        {
-          "ja": "日本語話せますか？",
-          "local": "일본어 할 수 있어요?",
-          "reading": "イルボノ ハルス イッソヨ"
+          "ja": "駅はどこですか？",
+          "local": "역은 어디예요?",
+          "reading": "ヨグン オディエヨ",
+          "category": "move"
         },
         {
           "ja": "助けてください",
           "local": "도와주세요",
-          "reading": "トワジュセヨ"
+          "reading": "トワジュセヨ",
+          "category": "emergency"
+        },
+        {
+          "ja": "病院はどこですか？",
+          "local": "병원이 어디예요?",
+          "reading": "ピョンウォニ オディエヨ",
+          "category": "emergency"
+        },
+        {
+          "ja": "すみません",
+          "local": "저기요",
+          "reading": "チョギヨ",
+          "category": "greeting"
+        },
+        {
+          "ja": "日本語話せますか？",
+          "local": "일본어 할 수 있어요?",
+          "reading": "イルボノ ハルス イッソヨ",
+          "category": "greeting"
+        },
+        {
+          "ja": "会計お願いします",
+          "local": "계산해 주세요",
+          "reading": "ケサネ ジュセヨ",
+          "category": "food"
+        },
+        {
+          "ja": "辛くしないでください",
+          "local": "맵지 않게 해 주세요",
+          "reading": "メプチ アンケ ヘジュセヨ",
+          "category": "food"
+        },
+        {
+          "ja": "美味しいです",
+          "local": "맛있어요",
+          "reading": "マシッソヨ",
+          "category": "food"
+        },
+        {
+          "ja": "タクシーを呼んでください",
+          "local": "택시 불러 주세요",
+          "reading": "テクシ プルロ ジュセヨ",
+          "category": "move"
         },
         {
           "ja": "この住所までお願いします",
           "local": "이 주소까지 가 주세요",
-          "reading": "イ ジュソカジ カ ジュセヨ"
+          "reading": "イ ジュソカジ カ ジュセヨ",
+          "category": "move"
         }
       ],
       "plug": "Cタイプ・SEタイプ（丸型2穴）",
@@ -409,5 +449,5 @@
     }
   },
   "updatedAt": "2026-12-14",
-  "version": 4
+  "version": 5
 }
