@@ -6,6 +6,7 @@
     "空港",
     "決済・交通",
     "翻訳",
+    "連絡",
     "出前",
     "予約",
     "帰国手続き"
@@ -273,64 +274,444 @@
       "ttsLocale": "ko-KR"
     },
     {
-      "apps": [],
-      "code": "JP",
+      "apps": [
+        {
+          "category": "地図",
+          "id": "google-maps",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Google Maps（グーグルマップ）",
+          "note": "BTS・MRTの経路案内も使える。オフライン地図の事前DL推奨。",
+          "packageAndroid": "com.google.android.apps.maps",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+        },
+        {
+          "category": "タクシー",
+          "id": "grab",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Grab（グラブ）",
+          "note": "タイの定番配車アプリ。料金が事前に分かり安心。",
+          "packageAndroid": "com.grabtaxi.passenger",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+        },
+        {
+          "category": "タクシー",
+          "id": "bolt",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Bolt（ボルト）",
+          "note": "Grabより安いことが多い配車アプリ。",
+          "packageAndroid": "ee.mtakso.client",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=ee.mtakso.client"
+        },
+        {
+          "category": "地下鉄",
+          "id": "the-skytrains",
+          "essential": true,
+          "iosScheme": "",
+          "name": "THE SKYTRAINs（スカイトレイン）",
+          "note": "BTSスカイトレイン公式アプリ。路線・料金検索。",
+          "packageAndroid": "th.btsc.theskytrains",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=th.btsc.theskytrains"
+        },
+        {
+          "category": "翻訳",
+          "id": "google-translate",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Google Translate（グーグル翻訳）",
+          "note": "タイ語のカメラ・音声翻訳。オフライン用データの事前DL推奨。",
+          "packageAndroid": "com.google.android.apps.translate",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate"
+        },
+        {
+          "category": "連絡",
+          "id": "line",
+          "essential": true,
+          "iosScheme": "",
+          "name": "LINE（ライン）",
+          "note": "タイで最も使われるメッセージアプリ。ホテルや店との連絡に。",
+          "packageAndroid": "jp.naver.line.android",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=jp.naver.line.android"
+        },
+        {
+          "category": "出前",
+          "id": "line-man",
+          "essential": true,
+          "iosScheme": "",
+          "name": "LINE MAN（ラインマン）",
+          "note": "タイ最大手の出前アプリ（LINE MAN Wongnai）。",
+          "packageAndroid": "",
+          "storeUrlAndroid": "",
+          "needsVerification": true
+        },
+        {
+          "category": "出前",
+          "id": "grab-food",
+          "essential": false,
+          "iosScheme": "",
+          "name": "GrabFood（グラブフード）",
+          "note": "Grabアプリ内の出前サービス。",
+          "packageAndroid": "com.grabtaxi.passenger",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+        },
+        {
+          "category": "予約",
+          "id": "klook",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Klook（クルック）",
+          "note": "ツアー・チケット・送迎の予約。",
+          "packageAndroid": "com.klook",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.klook"
+        },
+        {
+          "category": "予約",
+          "id": "agoda",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Agoda（アゴダ）",
+          "note": "ホテル予約。アジア圏に強い。",
+          "packageAndroid": "com.agoda.mobile.consumer",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer"
+        },
+        {
+          "category": "予約",
+          "id": "12go",
+          "essential": false,
+          "iosScheme": "",
+          "name": "12Go（トゥエルブゴー）",
+          "note": "長距離バス・鉄道・フェリー・航空券の予約。",
+          "packageAndroid": "co.go12.ticketapp",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=co.go12.ticketapp"
+        },
+        {
+          "category": "帰国手続き",
+          "id": "visit-japan-web",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Visit Japan Web",
+          "note": "日本帰国時の入国審査・税関申告。公式アプリはなく、デジタル庁の公式サイトで手続きします。",
+          "packageAndroid": "",
+          "storeUrlAndroid": "",
+          "webUrl": "https://www.vjw.digital.go.jp/"
+        }
+      ],
+      "code": "TH",
       "currency": {
-        "code": "JPY",
-        "jpyPerUnit": 1,
+        "code": "THB",
+        "jpyPerUnit": 4.748,
         "rateAsOf": "2026-12-14",
-        "rateNote": "",
-        "symbol": "¥"
+        "rateNote": "1バーツ=約4.75円（2026-12-14時点）から換算。両替・カード手数料は別。",
+        "symbol": "฿"
       },
-      "draftNote": "帰国時・国内旅行用。アプリ一覧は公開前に確認して埋める。",
       "emergency": [
         {
           "label": "警察",
-          "note": "",
-          "number": "110"
+          "note": "タイ語・英語対応",
+          "number": "191"
         },
         {
-          "label": "救急・消防",
+          "label": "救急車",
+          "note": "国立救急医療研究所。英語対応可",
+          "number": "1669"
+        },
+        {
+          "label": "消防",
           "note": "",
-          "number": "119"
+          "number": "199"
+        },
+        {
+          "label": "観光警察",
+          "note": "24時間対応。英語可、日本語対応の窓口もあり",
+          "number": "1155"
+        },
+        {
+          "label": "在タイ日本国大使館",
+          "note": "バンコク。夜間・休館日の緊急連絡も代表番号へ",
+          "number": "+66-2-207-8500"
+        },
+        {
+          "label": "在チェンマイ日本国総領事館",
+          "note": "チェンマイなど北部9県",
+          "number": "+66-52-012-500"
         }
       ],
-      "flag": "🇯🇵",
-      "nameJa": "日本",
-      "nameLocal": "日本",
+      "flag": "🇹🇭",
+      "nameJa": "タイ",
+      "nameLocal": "ประเทศไทย",
       "packingTemplates": [
         "basic"
       ],
-      "phrases": [],
-      "plug": "Aタイプ",
-      "status": "draft",
-      "timezoneNote": "基準（UTC+9）",
-      "tip": "原則不要",
-      "voltage": "100V / 50・60Hz",
+      "phrases": [
+        {
+          "ja": "こんにちは",
+          "local": "สวัสดี",
+          "reading": "サワッディー",
+          "category": "greeting"
+        },
+        {
+          "ja": "ありがとうございます",
+          "local": "ขอบคุณ",
+          "reading": "コープクン",
+          "category": "greeting"
+        },
+        {
+          "ja": "すみません",
+          "local": "ขอโทษ",
+          "reading": "コートート",
+          "category": "greeting"
+        },
+        {
+          "ja": "これください",
+          "local": "เอาอันนี้",
+          "reading": "アオアンニー",
+          "category": "food"
+        },
+        {
+          "ja": "いくらですか？",
+          "local": "เท่าไหร่",
+          "reading": "タオライ",
+          "category": "food"
+        },
+        {
+          "ja": "会計お願いします",
+          "local": "เช็คบิล",
+          "reading": "チェックビン",
+          "category": "food"
+        },
+        {
+          "ja": "辛くしないでください",
+          "local": "ไม่เผ็ด",
+          "reading": "マイペッ",
+          "category": "food"
+        },
+        {
+          "ja": "水をください",
+          "local": "ขอน้ำ",
+          "reading": "コーナーム",
+          "category": "food"
+        },
+        {
+          "ja": "トイレはどこですか？",
+          "local": "ห้องน้ำอยู่ไหน",
+          "reading": "ホンナーム ユーナイ",
+          "category": "move"
+        },
+        {
+          "ja": "駅はどこですか？",
+          "local": "สถานีอยู่ไหน",
+          "reading": "サターニー ユーナイ",
+          "category": "move"
+        },
+        {
+          "ja": "この住所までお願いします",
+          "local": "ไปที่อยู่นี้",
+          "reading": "パイ ティーユーニー",
+          "category": "move"
+        },
+        {
+          "ja": "空港までお願いします",
+          "local": "ไปสนามบิน",
+          "reading": "パイ サナームビン",
+          "category": "move"
+        },
+        {
+          "ja": "助けてください",
+          "local": "ช่วยด้วย",
+          "reading": "チュワイドゥアイ",
+          "category": "emergency"
+        },
+        {
+          "ja": "病院はどこですか？",
+          "local": "โรงพยาบาลอยู่ไหน",
+          "reading": "ローンパヤバーン ユーナイ",
+          "category": "emergency"
+        },
+        {
+          "ja": "日本語話せますか？",
+          "local": "พูดภาษาญี่ปุ่นได้ไหม",
+          "reading": "プート パーサーイープン ダイマイ",
+          "category": "emergency"
+        },
+        {
+          "ja": "パスポートをなくしました",
+          "local": "พาสปอร์ตหาย",
+          "reading": "パスポート ハーイ",
+          "category": "emergency"
+        }
+      ],
+      "plug": "A・B・Cタイプ（平型・丸型）",
+      "status": "ready",
+      "timezoneNote": "日本より2時間遅れ（UTC+7）",
+      "tip": "原則不要。高級店・ホテルでは10%程度が目安",
+      "voltage": "220V / 50Hz",
       "city": {
-        "nameJa": "東京",
-        "nameEn": "Tokyo",
-        "latitude": 35.6762,
-        "longitude": 139.6503
+        "nameJa": "バンコク",
+        "nameEn": "Bangkok",
+        "latitude": 13.7563,
+        "longitude": 100.5018
       },
-      "ttsLocale": "ja-JP"
+      "ttsLocale": "th-TH"
     },
     {
-      "apps": [],
+      "apps": [
+        {
+          "category": "地図",
+          "id": "google-maps",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Google Maps（グーグルマップ）",
+          "note": "アメリカでは定番。公共交通・渋滞情報も強い。",
+          "packageAndroid": "com.google.android.apps.maps",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+        },
+        {
+          "category": "タクシー",
+          "id": "uber",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Uber（ウーバー）",
+          "note": "全米で使える配車アプリ。料金は事前に表示される。",
+          "packageAndroid": "com.ubercab",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.ubercab"
+        },
+        {
+          "category": "タクシー",
+          "id": "lyft",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Lyft（リフト）",
+          "note": "Uberと並ぶ配車アプリ。都市部で強い。",
+          "packageAndroid": "me.lyft.android",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=me.lyft.android"
+        },
+        {
+          "category": "地下鉄",
+          "id": "transit",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Transit（トランジット）",
+          "note": "地下鉄・バスのリアルタイム時刻表。都市ごとに使える。",
+          "packageAndroid": "com.thetransitapp.droid",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.thetransitapp.droid"
+        },
+        {
+          "category": "翻訳",
+          "id": "google-translate",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Google Translate（グーグル翻訳）",
+          "note": "カメラ翻訳・音声翻訳。オフライン用データの事前DL推奨。",
+          "packageAndroid": "com.google.android.apps.translate",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate"
+        },
+        {
+          "category": "連絡",
+          "id": "whatsapp",
+          "essential": true,
+          "iosScheme": "",
+          "name": "WhatsApp（ワッツアップ）",
+          "note": "ホテルや現地の人との連絡に。",
+          "packageAndroid": "com.whatsapp",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.whatsapp"
+        },
+        {
+          "category": "出前",
+          "id": "doordash",
+          "essential": true,
+          "iosScheme": "",
+          "name": "DoorDash（ドアダッシュ）",
+          "note": "アメリカ最大手の出前アプリ。",
+          "packageAndroid": "com.dd.doordash",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.dd.doordash"
+        },
+        {
+          "category": "出前",
+          "id": "uber-eats",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Uber Eats（ウーバーイーツ）",
+          "note": "Uberの出前版。",
+          "packageAndroid": "com.ubercab.eats",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.ubercab.eats"
+        },
+        {
+          "category": "予約",
+          "id": "booking",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Booking.com（ブッキングドットコム）",
+          "note": "ホテル・航空券・レンタカーの予約。",
+          "packageAndroid": "com.booking",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.booking"
+        },
+        {
+          "category": "予約",
+          "id": "airbnb",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Airbnb（エアビーアンドビー）",
+          "note": "民泊・体験の予約。",
+          "packageAndroid": "com.airbnb.android",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.airbnb.android"
+        },
+        {
+          "category": "予約",
+          "id": "yelp",
+          "essential": false,
+          "iosScheme": "",
+          "name": "Yelp（イェルプ）",
+          "note": "レストラン・店の口コミ検索。",
+          "packageAndroid": "com.yelp.android",
+          "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.yelp.android"
+        },
+        {
+          "category": "帰国手続き",
+          "id": "visit-japan-web",
+          "essential": true,
+          "iosScheme": "",
+          "name": "Visit Japan Web",
+          "note": "日本帰国時の入国審査・税関申告。公式アプリはなく、デジタル庁の公式サイトで手続きします。",
+          "packageAndroid": "",
+          "storeUrlAndroid": "",
+          "webUrl": "https://www.vjw.digital.go.jp/"
+        }
+      ],
       "code": "US",
       "currency": {
         "code": "USD",
-        "jpyPerUnit": 0,
-        "rateAsOf": "",
-        "rateNote": "公開前にレートを設定",
+        "jpyPerUnit": 161.8,
+        "rateAsOf": "2026-12-14",
+        "rateNote": "1ドル=161.8円（2026-12-14時点）から換算。両替・カード手数料は別。",
         "symbol": "$"
       },
-      "draftNote": "地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。",
       "emergency": [
         {
           "label": "緊急（警察・救急・消防）",
-          "note": "",
+          "note": "英語対応。住所を伝えると出動が早い",
           "number": "911"
+        },
+        {
+          "label": "在アメリカ日本国大使館",
+          "note": "ワシントンDC",
+          "number": "+1-202-238-6700"
+        },
+        {
+          "label": "在ニューヨーク日本国総領事館",
+          "note": "ニューヨーク・ニュージャージーなど",
+          "number": "+1-212-371-8222"
+        },
+        {
+          "label": "在ロサンゼルス日本国総領事館",
+          "note": "南カリフォルニア・アリゾナ",
+          "number": "+1-213-617-6700"
+        },
+        {
+          "label": "在ホノルル日本国総領事館",
+          "note": "ハワイ",
+          "number": "+1-808-543-3111"
         }
       ],
       "flag": "🇺🇸",
@@ -339,11 +720,102 @@
       "packingTemplates": [
         "basic"
       ],
-      "phrases": [],
-      "plug": "Aタイプ・Bタイプ",
-      "status": "draft",
-      "timezoneNote": "都市により日本より13〜17時間遅れ（夏時間で変動）",
-      "tip": "レストラン等で15〜20%が目安",
+      "phrases": [
+        {
+          "ja": "こんにちは",
+          "local": "Hello",
+          "reading": "ハロー",
+          "category": "greeting"
+        },
+        {
+          "ja": "ありがとうございます",
+          "local": "Thank you",
+          "reading": "サンキュー",
+          "category": "greeting"
+        },
+        {
+          "ja": "すみません",
+          "local": "Excuse me",
+          "reading": "エクスキューズミー",
+          "category": "greeting"
+        },
+        {
+          "ja": "これください",
+          "local": "This one, please",
+          "reading": "ディスワン プリーズ",
+          "category": "food"
+        },
+        {
+          "ja": "いくらですか？",
+          "local": "How much is it?",
+          "reading": "ハウマッチ イズイット",
+          "category": "food"
+        },
+        {
+          "ja": "会計お願いします",
+          "local": "Check, please",
+          "reading": "チェック プリーズ",
+          "category": "food"
+        },
+        {
+          "ja": "水をください",
+          "local": "Water, please",
+          "reading": "ウォーター プリーズ",
+          "category": "food"
+        },
+        {
+          "ja": "トイレはどこですか？",
+          "local": "Where is the restroom?",
+          "reading": "ウェア イズ ザ レストルーム",
+          "category": "move"
+        },
+        {
+          "ja": "駅はどこですか？",
+          "local": "Where is the station?",
+          "reading": "ウェア イズ ザ ステーション",
+          "category": "move"
+        },
+        {
+          "ja": "この住所までお願いします",
+          "local": "Please take me to this address",
+          "reading": "プリーズ テイクミー トゥ ディス アドレス",
+          "category": "move"
+        },
+        {
+          "ja": "空港までお願いします",
+          "local": "To the airport, please",
+          "reading": "トゥ ジ エアポート プリーズ",
+          "category": "move"
+        },
+        {
+          "ja": "助けてください",
+          "local": "Help me",
+          "reading": "ヘルプミー",
+          "category": "emergency"
+        },
+        {
+          "ja": "病院はどこですか？",
+          "local": "Where is a hospital?",
+          "reading": "ウェア イズ ア ホスピタル",
+          "category": "emergency"
+        },
+        {
+          "ja": "日本語話せますか？",
+          "local": "Do you speak Japanese?",
+          "reading": "ドゥーユー スピーク ジャパニーズ",
+          "category": "emergency"
+        },
+        {
+          "ja": "パスポートをなくしました",
+          "local": "I lost my passport",
+          "reading": "アイ ロスト マイ パスポート",
+          "category": "emergency"
+        }
+      ],
+      "plug": "Aタイプ・Bタイプ（平型2穴・3穴）",
+      "status": "ready",
+      "timezoneNote": "都市により日本より13〜19時間遅れ（夏時間で変動）",
+      "tip": "レストラン等で15〜20%が目安。会計時にチップを上乗せ",
       "voltage": "120V / 60Hz",
       "city": {
         "nameJa": "ニューヨーク",
@@ -352,49 +824,6 @@
         "longitude": -74.006
       },
       "ttsLocale": "en-US"
-    },
-    {
-      "apps": [],
-      "code": "BR",
-      "currency": {
-        "code": "BRL",
-        "jpyPerUnit": 0,
-        "rateAsOf": "",
-        "rateNote": "公開前にレートを設定",
-        "symbol": "R$"
-      },
-      "draftNote": "地図・配車・出前・翻訳の枠だけ用意。アプリは公開前に確認して埋める。",
-      "emergency": [
-        {
-          "label": "警察",
-          "note": "",
-          "number": "190"
-        },
-        {
-          "label": "救急",
-          "note": "",
-          "number": "192"
-        }
-      ],
-      "flag": "🇧🇷",
-      "nameJa": "ブラジル",
-      "nameLocal": "Brasil",
-      "packingTemplates": [
-        "basic"
-      ],
-      "phrases": [],
-      "plug": "Cタイプ・Nタイプ",
-      "status": "draft",
-      "timezoneNote": "日本より12時間遅れ（サンパウロ基準）",
-      "tip": "レストランで10%程度が目安",
-      "voltage": "127V/220V（都市により異なる）/ 60Hz",
-      "city": {
-        "nameJa": "サンパウロ",
-        "nameEn": "São Paulo",
-        "latitude": -23.5505,
-        "longitude": -46.6333
-      },
-      "ttsLocale": "pt-BR"
     }
   ],
   "note": "サーバー管理用データ。会社サイトに travel-apps.json として置き、アプリ更新なしで国・アプリ・フレーズ・レートを追加/入れ替えする。affiliate.json / apps-promo.json と同じ方式。レートは目安で、アプリ内でも手修正できる。",
@@ -450,5 +879,5 @@
     }
   },
   "updatedAt": "2026-12-15",
-  "version": 7
+  "version": 8
 }
