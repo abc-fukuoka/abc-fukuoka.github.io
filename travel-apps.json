@@ -15,6 +15,7 @@
       "apps": [
         {
           "category": "地図",
+          "id": "naver-map",
           "essential": true,
           "iosScheme": "nmap://",
           "name": "NAVER Map（ネイバーマップ）",
@@ -24,6 +25,7 @@
         },
         {
           "category": "地図",
+          "id": "kakao-map",
           "essential": false,
           "iosScheme": "",
           "name": "KakaoMap（カカオマップ）",
@@ -34,6 +36,7 @@
         },
         {
           "category": "タクシー",
+          "id": "kakao-t",
           "essential": true,
           "iosScheme": "",
           "name": "Kakao T（カカオT）",
@@ -43,6 +46,7 @@
         },
         {
           "category": "タクシー",
+          "id": "uber",
           "name": "Uber（ウーバー）",
           "packageAndroid": "com.ubercab",
           "iosScheme": "uber://",
@@ -53,6 +57,7 @@
         },
         {
           "category": "タクシー",
+          "id": "k-ride",
           "essential": false,
           "iosScheme": "",
           "name": "k.ride（ケーライド）",
@@ -62,6 +67,7 @@
         },
         {
           "category": "地下鉄",
+          "id": "kakao-metro",
           "essential": true,
           "iosScheme": "",
           "name": "KakaoMetro（カカオメトロ）",
@@ -71,6 +77,7 @@
         },
         {
           "category": "決済・交通",
+          "id": "wowpass",
           "essential": true,
           "iosScheme": "",
           "name": "WOWPASS（ワオパス）",
@@ -80,6 +87,7 @@
         },
         {
           "category": "翻訳",
+          "id": "papago",
           "essential": true,
           "iosScheme": "",
           "name": "Papago（パパゴ）",
@@ -89,6 +97,7 @@
         },
         {
           "category": "電車",
+          "id": "korail-plus",
           "essential": false,
           "iosScheme": "",
           "name": "KORAIL+（KTX予約）",
@@ -99,6 +108,7 @@
         },
         {
           "category": "連絡",
+          "id": "kakaotalk",
           "essential": false,
           "iosScheme": "",
           "name": "KakaoTalk（カカオトーク）",
@@ -399,5 +409,5 @@
     }
   },
   "updatedAt": "2026-12-14",
-  "version": 3
+  "version": 4
 }

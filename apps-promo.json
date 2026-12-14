@@ -13,6 +13,13 @@
       "label": "写真整理アプリ",
       "iconUrl": "https://abc-fukuoka.github.io/phototidy-icon.png",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.phototidy"
+    },
+    {
+      "package": "jp.abc.tabipocket",
+      "name": "旅ぽけ",
+      "label": "旅行アプリ",
+      "iconUrl": "https://abc-fukuoka.github.io/tabi-icon.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.tabipocket"
     }
   ]
 }
