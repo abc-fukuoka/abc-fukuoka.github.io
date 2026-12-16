@@ -1,15 +1,51 @@
 {
  "items": [
   {
-   "id": "rakuten-switch2",
-   "title": "Nintendo Switch 2（日本語・国内専用）",
-   "productName": "Nintendo Switch 2（日本語・国内専用）",
-   "url": "https://hb.afl.rakuten.co.jp/ichiba/5a9fcca0.11503f66.5a9fcca1.cfc4e578/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falljapan-online-shop%2F4902370553024%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
-   "image": "https://shop.r10s.jp/alljapan-online-shop/cabinet/switch2set/imgrc0125054209.jpg",
+   "id": "aff-2",
+   "title": "【酸素パイポ】SQ 選べる2本セット マルマン",
+   "productName": "【酸素パイポ】SQ 選べる2本セット マルマン",
+   "url": "https://hb.afl.rakuten.co.jp/ichiba/5afdb3a7.9ab29ec9.5afdb3a8.791939e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarumanhealth%2F10000819%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+   "image": "https://image.rakuten.co.jp/marumanhealth/cabinet/kinen/sanso_paipo/1000819-m2.jpg",
+   "price": 5643,
+   "currency": "JPY",
+   "priceSource": "rakuten",
+   "description": "ニコチン0・タール0。口寂しさや気分転換に。約450回吸引できる酸素パイポの2本セット。",
+   "buttonText": "楽天で見る"
+  },
+  {
+   "id": "aff-4",
+   "title": "【50％OFF対象】電子タバコ タール ニコチン0 VAPE ベイプ 電子タバコ 使い捨て シーシャ 持ち運び スターターキット 本体 iPPUKU RELAX 樽 持ち運びシーシャ 水蒸気 おすすめ シーシャ ニコパフ フレーバー 禁煙",
+   "productName": "【50％OFF対象】電子タバコ タール ニコチン0 VAPE ベイプ 電子タバコ 使い捨て シーシャ 持ち運び スターターキット 本体 iPPUKU RELAX 樽 持ち運びシーシャ 水蒸気 おすすめ シーシャ ニコパフ フレーバー 禁煙",
+   "url": "https://hb.afl.rakuten.co.jp/ichiba/5afde569.e75f2b51.5afde56a.5e495875/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feast1%2Ftaru%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+   "image": "https://image.rakuten.co.jp/east1/cabinet/ippuku_taru/rpg/0.jpg",
+   "price": 2400,
+   "currency": "JPY",
+   "priceSource": "rakuten",
+   "description": "ニコチン0・タール0。約6000回吸引、Type-C充電対応。選べる3フレーバーの樽型持ち運び電子シーシャ",
+   "buttonText": "詳しく見る"
+  },
+  {
+   "id": "aff-3",
+   "title": "【第(2)類医薬品】ニコレット(96コ入(セルフメディケーション税制対象))【ニコレット】[禁煙補助剤 ニコチンガム 禁煙時のイライラ・集中困難]",
+   "productName": "【第(2)類医薬品】ニコレット(96コ入(セルフメディケーション税制対象))【ニコレット】[禁煙補助剤 ニコチンガム 禁煙時のイライラ・集中困難]",
+   "url": "https://hb.afl.rakuten.co.jp/ichiba/5afde000.f0f25d68.5afde001.7be69812/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenkocom%2Fx524530h%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+   "image": "https://image.rakuten.co.jp/kenkocom/cabinet/z168/z4987123142168.jpg",
+   "price": 5820,
+   "currency": "JPY",
+   "priceSource": "rakuten",
+   "description": "ニコレットはタバコをやめたいと望む人のための医薬品で、禁煙時のイライラ・集中困難などの症状を緩和します。",
+   "buttonText": "詳しく見る"
+  },
+  {
+   "id": "aff-1",
+   "title": "Nintendo Switch 2（日本語・国内専用）本体",
+   "productName": "Nintendo Switch 2（日本語・国内専用）本体",
+   "url": "https://hb.afl.rakuten.co.jp/ichiba/5a9fcca0.11503f66.5a9fcca1.cfc4e578/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falljapan-online-shop%2F4902370553024%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaihou-sanin/cabinet/izumo/13343830/p6114981.jpg",
    "price": 61600,
    "currency": "JPY",
    "priceSource": "rakuten",
-   "description": "禁煙で浮いたお金で狙える、ご褒美の大本命。",
+   "description": "禁煙で貯めたお金のご褒美に。大きく見やすくなった画面と新しいJoy-Con 2で遊べる新型ゲーム機です。",
    "buttonText": "楽天で見る"
   },
   {
