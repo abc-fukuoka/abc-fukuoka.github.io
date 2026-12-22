@@ -1,5 +1,11 @@
 {
   "schemaVersion": 1,
   "algorithm": "SHA-256",
-  "codes": []
+  "codes": [],
+  "version": 1,
+  "apps": {
+    "matomesave": {
+      "codes": []
+    }
+  }
 }
