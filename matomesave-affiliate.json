@@ -35,6 +35,30 @@
       "priceSource": "rakuten",
       "description": "低温製法米のもち米を使った生切りもち・生まるもち。個包装で保存に便利、正月や非常食に。",
       "buttonText": "楽天で見る"
+    },
+    {
+      "id": "1kg-2kg",
+      "title": "〈無塩〉骨取り銀さけ 訳あり 鮭（選べる1kg・2kg）｜骨取り鮭 骨なし チリ産 養殖 銀鮭 厚切り 切身 冷凍",
+      "productName": "〈無塩〉骨取り銀さけ 訳あり 鮭（選べる1kg・2kg）｜骨取り鮭 骨なし チリ産 養殖 銀鮭 厚切り 切身 冷凍",
+      "url": "https://hb.afl.rakuten.co.jp/ichiba/5b591b96.a94b72ea.5b591b97.51734294/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000120%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+      "image": "https://image.rakuten.co.jp/yamagoiida/cabinet/12604244/13204764/13204768/gin_sake_m001.jpg",
+      "price": 3990,
+      "currency": "JPY",
+      "priceSource": "",
+      "description": "脂のりいい濃厚なうま味を食卓へ！骨取り済みだから家族みんなが安心してお召し上がりいただけます。",
+      "buttonText": "詳しく見る"
+    },
+    {
+      "id": "eleki-lift-brighte",
+      "title": "ELEKI LIFT 美顔器 リフトアップ ブライト エレキリフト / Brighte 美顔器",
+      "productName": "ELEKI LIFT 美顔器 リフトアップ ブライト エレキリフト / Brighte 美顔器",
+      "url": "https://hb.afl.rakuten.co.jp/ichiba/5b592020.26de9d80.5b592021.16949f19/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrighte-onlineshop%2Fbrt-fl170%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+      "image": "https://shop.r10s.jp/brighte-onlineshop/cabinet/10566429/10575588/10661392/brt-fl170_261218.jpg",
+      "price": 58000,
+      "currency": "JPY",
+      "priceSource": "",
+      "description": "サロン級の肌管理をこれ一つで実現する1台15役の美顔器で、イオン導出・EMS・RF・赤青LEDの3モードを搭載しています。",
+      "buttonText": "詳しく見る"
     }
   ]
 }
