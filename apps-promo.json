@@ -5,14 +5,16 @@
       "label": "写真整理アプリ",
       "name": "PhotoClean",
       "package": "jp.abc.phototidy",
-      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.phototidy"
+      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.phototidy",
+      "description": "写真をスワイプで整理。重複・似た写真も見つけて、容量を空けられます。"
     },
     {
       "iconUrl": "https://abc-fukuoka.github.io/hitoiki-icon.png",
       "label": "禁煙貯金アプリ",
       "name": "ひと息貯金",
       "package": "jp.abc.hitoiki",
-      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.hitoiki"
+      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.hitoiki",
+      "description": "タバコを我慢した分が、貯金として貯まっていく禁煙アプリ。"
     }
   ]
 }
