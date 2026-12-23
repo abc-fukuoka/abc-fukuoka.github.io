@@ -15,6 +15,14 @@
       "package": "jp.abc.hitoiki",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.hitoiki",
       "description": "タバコを我慢した分が、貯金として貯まっていく禁煙アプリ。"
+    },
+    {
+      "iconUrl": "https://abc-fukuoka.github.io/matomebox-icon.png",
+      "label": "リンク保存アプリ",
+      "name": "まとめ箱",
+      "package": "jp.abc.matomebox",
+      "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.matomebox",
+      "description": "いろんなアプリの「あとで見たい」を、共有ボタンから保存して整理できます。"
     }
   ]
 }
