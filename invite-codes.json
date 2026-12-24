@@ -5,7 +5,20 @@
   "version": 1,
   "apps": {
     "matomesave": {
-      "codes": []
+      "codes": [
+        {
+          "id": "inv-7wcx48kc",
+          "label": "本人専用",
+          "salt": "8d39ba888f2f3de41c33b30b3c8861fd",
+          "hash": "758d960451ddd5f75646c7d93c653bd8ade29b84c199a465e66f4f9c03cb3348",
+          "plan": "lifetime",
+          "durationDays": null,
+          "months": null,
+          "validUntil": null,
+          "expiresAt": null,
+          "enabled": true
+        }
+      ]
     }
   }
 }
