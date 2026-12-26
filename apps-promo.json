@@ -1,7 +1,7 @@
 {
   "apps": [
     {
-      "iconUrl": "https://abc-fukuoka.github.io/phototidy-icon.png",
+      "iconUrl": "https://apps-abc.com/phototidy-icon.png",
       "label": "写真整理アプリ",
       "name": "PhotoClean",
       "package": "jp.abc.phototidy",
@@ -9,7 +9,7 @@
       "description": "写真をスワイプで整理。重複・似た写真も見つけて、容量を空けられます。"
     },
     {
-      "iconUrl": "https://abc-fukuoka.github.io/hitoiki-icon.png",
+      "iconUrl": "https://apps-abc.com/hitoiki-icon.png",
       "label": "禁煙貯金アプリ",
       "name": "ひと息貯金",
       "package": "jp.abc.hitoiki",
@@ -17,7 +17,7 @@
       "description": "タバコを我慢した分が、貯金として貯まっていく禁煙アプリ。"
     },
     {
-      "iconUrl": "https://abc-fukuoka.github.io/matomebox-icon.png",
+      "iconUrl": "https://apps-abc.com/matomebox-icon.png",
       "label": "リンク保存アプリ",
       "name": "まとめ箱",
       "package": "jp.abc.matomebox",
