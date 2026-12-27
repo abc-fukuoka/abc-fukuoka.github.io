@@ -6,7 +6,8 @@
       "name": "PhotoClean",
       "package": "jp.abc.phototidy",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.phototidy",
-      "description": "写真をスワイプで整理。重複・似た写真も見つけて、容量を空けられます。"
+      "description": "写真をスワイプで整理。重複・似た写真も見つけて、容量を空けられます。",
+      "iosStoreUrl": ""
     },
     {
       "iconUrl": "https://apps-abc.com/hitoiki-icon.png",
@@ -14,7 +15,8 @@
       "name": "ひと息貯金",
       "package": "jp.abc.hitoiki",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.hitoiki",
-      "description": "タバコを我慢した分が、貯金として貯まっていく禁煙アプリ。"
+      "description": "タバコを我慢した分が、貯金として貯まっていく禁煙アプリ。",
+      "iosStoreUrl": ""
     },
     {
       "iconUrl": "https://apps-abc.com/matomebox-icon.png",
@@ -22,7 +24,8 @@
       "name": "まとめ箱",
       "package": "jp.abc.matomebox",
       "storeUrl": "https://play.google.com/store/apps/details?id=jp.abc.matomebox",
-      "description": "いろんなアプリの「あとで見たい」を、共有ボタンから保存して整理できます。"
+      "description": "いろんなアプリの「あとで見たい」を、共有ボタンから保存して整理できます。",
+      "iosStoreUrl": ""
     }
   ]
 }
